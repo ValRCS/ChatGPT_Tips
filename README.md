@@ -1,2 +1,42 @@
-# ChatGPT_Tips
-General Tips and Lifehacks and research on ChatGPT various tools
+# ChatGPT Tips
+
+General tips, workflows and research on ChatGPT, Work, Codex, Dots and related AI tools.
+
+This repository is a public, version-controlled knowledge base for experienced AI users. Product capabilities and usage limits change; dated reports describe their research date, not guaranteed current behavior.
+
+## Repository taxonomy
+
+| Directory | Scope |
+| --- | --- |
+| [reports/](reports/) | Dated capability research, release snapshots and evidence-based product assessments. |
+| [workflows/](workflows/) | Reusable operational playbooks for Chat, Work, Codex and other AI-assisted activities. |
+| [experiments/](experiments/) | Hands-on evaluations, reproducible benchmarks and observed behavior. |
+| [configuration/](configuration/) | Reusable instruction templates, permission policies and environment configuration. |
+| [troubleshooting/](troubleshooting/) | Specific symptoms, diagnostic procedures, root causes and verified remedies. |
+| [comparisons/](comparisons/) | Cross-product, cross-model and cross-platform comparative analyses. |
+
+## Chronological index
+
+| Date | Document | Category |
+| --- | --- | --- |
+| 2026-12-03 | [ChatGPT Dots on Plus: Capabilities, Agent Orchestration and Advanced Workflows](reports/2026-12-03-chatgpt-dots-plus-capabilities-and-agent-orchestration.md) | Report |
+| 2026-09-02 | [Concurrent web chat workflow](workflows/2026-09-02_chatgpt-web-ui-concurrent-chat-workflow.md) | workflows |
+| 2026-09-02 | [Programming workflow and model routing](workflows/2026-09-02-1954-EEST-chatgpt-programming-workflow-model-routing.md) | workflows |
+| 2026-09-01 | [Codex VS Code and desktop project/chat synchronization](reports/2026-09-01-1420-EEST-codex-vscode-desktop-project-chat-sync-status.md) | reports |
+| 2026-09-01 | [Plus usage optimization and model routing](workflows/2026-09-01-chatgpt-plus-usage-optimization-model-effort-and-tool-routing.md) | workflows |
+| 2026-09-01 | [ChatGPT Work capabilities and access modes](reports/2026-09-01-chatgpt-work-plus-capabilities-and-access-modes.md) | reports |
+
+## Writing and maintenance conventions
+
+- Use `YYYY-MM-DD-short-descriptive-title.md` for dated entries; include a local time and timezone when it matters. Preserve existing filenames when migrating historical material.
+- State the observation or research date, product surface, plan, scope, evidence, limitations and source URLs.
+- Clearly separate documented capabilities, direct observations, hypotheses and recommendations.
+- For experiments, record setup, versions, procedure, expected and actual results, and reproducibility constraints.
+- Use GitHub-compatible Markdown, relative internal links and Mermaid where helpful. Keep one canonical copy of a document; cross-link rather than duplicate.
+- Preserve historical reports; add dated follow-ups or clearly labeled corrections instead of silently treating old claims as current.
+- Do not publish private project details, credentials, personal schedules, restricted data or confidential paths. Use synthetic or generalized examples.
+- Choose a category by the primary purpose of the document; update the directory README and root index when adding a dated entry.
+
+## License
+
+[MIT](LICENSE).

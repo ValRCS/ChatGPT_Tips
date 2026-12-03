@@ -1,0 +1,13 @@
+# Workflows
+
+Reusable operational playbooks for Chat, Work, Codex and other AI-assisted activities.
+
+Include prerequisites, steps, verification and guardrails.
+
+## Index
+
+- [Plus usage optimization and model routing](2026-09-01-chatgpt-plus-usage-optimization-model-effort-and-tool-routing.md) (2026-09-01)
+- [Programming workflow and model routing](2026-09-02-1954-EEST-chatgpt-programming-workflow-model-routing.md) (2026-09-02)
+- [Concurrent web chat workflow](2026-09-02_chatgpt-web-ui-concurrent-chat-workflow.md) (2026-09-02)
+
+[Return to repository index](../README.md)

@@ -1,0 +1,13 @@
+# Reports
+
+Dated capability research, release snapshots and evidence-based product assessments.
+
+Include research date, scope, source URLs and caveats.
+
+## Index
+
+- [ChatGPT Dots on Plus: Capabilities, Agent Orchestration and Advanced Workflows](2026-12-03-chatgpt-dots-plus-capabilities-and-agent-orchestration.md) (2026-12-03)
+- [Codex VS Code and desktop project/chat synchronization](2026-09-01-1420-EEST-codex-vscode-desktop-project-chat-sync-status.md) (2026-09-01)
+- [ChatGPT Work capabilities and access modes](2026-09-01-chatgpt-work-plus-capabilities-and-access-modes.md) (2026-09-01)
+
+[Return to repository index](../README.md)
