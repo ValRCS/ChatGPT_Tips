@@ -61,3 +61,7 @@ Not yet established by this experiment: fully automatic ChatGPT-to-Drive transfe
 - [OpenAI: Images in ChatGPT](https://help.openai.com/en/articles/11084440-images-in-chatgpt)
 - [Google: Upload files and folders to Google Drive on Android](https://support.google.com/drive/answer/2424368?co=GENIE.Platform%3DAndroid)
 - [GitHub REST API: Git blobs](https://docs.github.com/en/rest/git/blobs)
+
+## Follow-up investigation
+
+See [Agentic image processing and binary publishing: capability test and roadmap](../experiments/2026-12-03-agentic-image-processing-and-binary-publishing.md) (2026-12-03) for the direct retrieval experiment, deterministic image processing proposal, and future proof-of-concept stages.
