@@ -19,6 +19,7 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-03 | [ChatGPT Gmail Connector Security: Permissions, Drafts and Human-Only Email Sending](reports/2026-12-03-chatgpt-gmail-connector-permissions-and-email-sending-security.md) | Report |
 | 2026-12-03 | [ChatGPT Dots on Plus: Capabilities, Agent Orchestration and Advanced Workflows](reports/2026-12-03-chatgpt-dots-plus-capabilities-and-agent-orchestration.md) | Report |
 | 2026-09-02 | [Concurrent web chat workflow](workflows/2026-09-02_chatgpt-web-ui-concurrent-chat-workflow.md) | workflows |
 | 2026-09-02 | [Programming workflow and model routing](workflows/2026-09-02-1954-EEST-chatgpt-programming-workflow-model-routing.md) | workflows |

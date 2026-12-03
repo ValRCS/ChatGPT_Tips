@@ -190,6 +190,7 @@ Official documentation reviewed 2026-12-03:
 
 ## Related repository documents
 
+- [2026-12-03 follow-up: Gmail connector permissions and human-only email sending](2026-12-03-chatgpt-gmail-connector-permissions-and-email-sending-security.md)
 - [ChatGPT Work, Plus capabilities and access modes](2026-09-01-chatgpt-work-plus-capabilities-and-access-modes.md)
 - [Plus usage optimization and tool routing](../workflows/2026-09-01-chatgpt-plus-usage-optimization-model-effort-and-tool-routing.md)
 - [Programming workflow and model routing](../workflows/2026-09-02-1954-EEST-chatgpt-programming-workflow-model-routing.md)
