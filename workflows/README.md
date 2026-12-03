@@ -10,4 +10,6 @@ Include prerequisites, steps, verification and guardrails.
 - [Programming workflow and model routing](2026-09-02-1954-EEST-chatgpt-programming-workflow-model-routing.md) (2026-09-02)
 - [Concurrent web chat workflow](2026-09-02_chatgpt-web-ui-concurrent-chat-workflow.md) (2026-09-02)
 
+- [Android: publish ChatGPT images to GitHub through Google Drive](2026-12-03-android-chatgpt-images-google-drive-github.md) (2026-12-03)
+
 [Return to repository index](../README.md)
