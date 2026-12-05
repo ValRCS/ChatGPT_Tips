@@ -194,3 +194,38 @@ Official documentation reviewed 2026-12-03:
 - [ChatGPT Work, Plus capabilities and access modes](2026-09-01-chatgpt-work-plus-capabilities-and-access-modes.md)
 - [Plus usage optimization and tool routing](../workflows/2026-09-01-chatgpt-plus-usage-optimization-model-effort-and-tool-routing.md)
 - [Programming workflow and model routing](../workflows/2026-09-02-1954-EEST-chatgpt-programming-workflow-model-routing.md)
+
+## Follow-up — 2026-12-05 23:18 EET (Europe/Riga, UTC+02:00): Dots versus Pets
+
+**Observation acquired:** 2026-12-04 21:47 EET, ChatGPT Plus native Android app, Latvia. The user noticed an entry named Pets under Plugins without remembering installing it. **Documentation rechecked:** 2026-12-05. This is a user-reported interface observation, not an inspection of the account's installation history.
+
+### Architectural distinction
+
+| Dimension | Dot | Pet |
+| --- | --- | --- |
+| Role | Persistent personal agent | Optional visual companion and activity interface |
+| Ongoing objectives and adaptive follow-up | Supported | Not an independent agent |
+| Compute | Own cloud computer; authorized local computers may also be connected | No separate agent compute attributable to the pet |
+| Memory | Conversation context, relevant account memory and operational notes | Appearance/position settings; not a separate operational memory |
+| Permissions | Connected services and computers subject to applicable permissions | Selecting an appearance does not confer connector or computer permissions |
+| Practical use | Coordinate ongoing responsibilities and delegated tasks | Follow active chats, see requests for input and open conversations |
+
+The official [Meet dots](https://learn.chatgpt.com/docs/dots) documentation confirms cross-device continuity, adaptive follow-up and background delegation. A dot's cloud work need not depend on a running personal computer; local tasks require the connected machine to be online with the app running. The page also notes expansion of the models powering dots to include GPT-6.1 Terra; this does not establish which model a specific Plus task uses, or a new rollout date.
+
+### Pets: documented interfaces and operational use
+
+According to [Pets — ChatGPT Learn](https://learn.chatgpt.com/docs/pets), the desktop companion on Windows/macOS provides a floating interface with text/voice Quick Chat and an activity tray. Its four states are Running, Needs input, Ready and Blocked. When several chats are active, input requests take precedence, followed by blocked, ready and running work.
+
+- Windows: Win+Alt+P; macOS: Option+Space (default shortcuts with the app running). The desktop command is `/pet`. Mini mode retains the controls without the character.
+- Web: supported Work chats can display a pet but do not have the desktop overlay or activity tray.
+- Codex CLI: `/pets` or `/pet`, subject to terminal graphics compatibility; `/pets off` disables the companion. The IDE extension has no dedicated pet picker.
+- Customization: desktop uses the bundled `hatch-pet` skill; local custom pets do not automatically sync to web. Web accepts transparent PNG/WebP sprite sheets of exactly 1536 × 1872 pixels, at most 20 MiB.
+- A Quick Chat started through the desktop floating controls is outside a Project. Start inside the appropriate Project when its instructions and context matter.
+
+Pets predates the December Plus expansion of dots. The previous chat attributed the original Codex Pets launch to May 2026; the exact historical launch date was not independently reverified in this follow-up. The official current Pets documentation does not establish Android feature parity, whether its Plugins entry is preinstalled for every user, or the date it became visible on this account. The plugin-directory search returned no Pets result; that does not contradict the documented built-in capability or prove an installation state.
+
+### Implications for governance and knowledge management
+
+Use dots for bounded ongoing coordination and Pets/Mini for monitoring interactive agentic work. Neither replaces Git as a durable record. Prefer explicit project context and repository links for delegation. The Pet interface does not remove existing approval requirements; do not infer technical permission enforcement from a dot's behavioral instructions. The separate [Gmail connector permissions report](2026-12-03-chatgpt-gmail-connector-permissions-and-email-sending-security.md) remains the relevant record for human-only email sending.
+
+**Verification limits:** Official documentation checked; no desktop or mobile functional test, account installation audit, new quota benchmark or agent delegation experiment was performed. No permissions or plugins were changed.
