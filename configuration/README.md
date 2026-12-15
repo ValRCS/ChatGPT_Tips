@@ -6,6 +6,6 @@ Use portable templates; never include secrets or live private configuration.
 
 ## Index
 
-No entries yet. Add dated documents here as relevant.
+- [Dots supervision policy and activity ledger](2026-12-15-dots-supervision-policy-and-activity-ledger.md) (2026-12-15)
 
 [Return to repository index](../README.md)

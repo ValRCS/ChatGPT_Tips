@@ -19,6 +19,8 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-15 | [Dots: Controls, Activity Monitoring and Governance](reports/2026-12-15-dots-controls-activity-monitoring-and-governance.md) | Report |
+| 2026-12-15 | [Dots supervision policy and activity ledger](configuration/2026-12-15-dots-supervision-policy-and-activity-ledger.md) | Configuration |
 | 2026-12-15 | [Dots on December 15, 2026: Ecosystem, Persistent Coordination and GitHub-backed Memory](reports/2026-12-15-dots-ecosystem-and-persistent-agent-workflows.md) · [Interactive visuals](reports/2026-12-15-dots-ecosystem-and-persistent-agent-workflows.html) | Report |
 | 2026-12-03 | [Agentic image processing and binary publishing: capability test and roadmap](experiments/2026-12-03-agentic-image-processing-and-binary-publishing.md) | Experiment |
 | 2026-12-03 | [Android: publish ChatGPT images to GitHub through Google Drive](workflows/2026-12-03-android-chatgpt-images-google-drive-github.md) | Workflow |

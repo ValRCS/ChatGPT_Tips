@@ -6,6 +6,7 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [Dots: Controls, Activity Monitoring and Governance](2026-12-15-dots-controls-activity-monitoring-and-governance.md) (2026-12-15)
 - [Dots on December 15, 2026: Ecosystem, Persistent Coordination and GitHub-backed Memory](2026-12-15-dots-ecosystem-and-persistent-agent-workflows.md) (2026-12-15) · [Interactive visuals](2026-12-15-dots-ecosystem-and-persistent-agent-workflows.html)
 
 - [ChatGPT Gmail Connector Security: Permissions, Drafts and Human-Only Email Sending](2026-12-03-chatgpt-gmail-connector-permissions-and-email-sending-security.md) (2026-12-03)
