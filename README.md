@@ -19,6 +19,7 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-17 | [ChatGPT Plus: Shared Usage, Model Selection and Subagent Control](reports/2026-12-17-chatgpt-plus-shared-usage-and-subagent-control.md) | Report |
 | 2026-12-15 | [Dots: Controls, Activity Monitoring and Governance](reports/2026-12-15-dots-controls-activity-monitoring-and-governance.md) | Report |
 | 2026-12-15 | [Dots supervision policy and activity ledger](configuration/2026-12-15-dots-supervision-policy-and-activity-ledger.md) | Configuration |
 | 2026-12-15 | [Dots on December 15, 2026: Ecosystem, Persistent Coordination and GitHub-backed Memory](reports/2026-12-15-dots-ecosystem-and-persistent-agent-workflows.md) · [Interactive visuals](reports/2026-12-15-dots-ecosystem-and-persistent-agent-workflows.html) | Report |

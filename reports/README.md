@@ -6,6 +6,7 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [ChatGPT Plus: Shared Usage, Model Selection and Subagent Control](2026-12-17-chatgpt-plus-shared-usage-and-subagent-control.md) (2026-12-17)
 - [Dots: Controls, Activity Monitoring and Governance](2026-12-15-dots-controls-activity-monitoring-and-governance.md) (2026-12-15)
 - [Dots on December 15, 2026: Ecosystem, Persistent Coordination and GitHub-backed Memory](2026-12-15-dots-ecosystem-and-persistent-agent-workflows.md) (2026-12-15) · [Interactive visuals](2026-12-15-dots-ecosystem-and-persistent-agent-workflows.html)
 
