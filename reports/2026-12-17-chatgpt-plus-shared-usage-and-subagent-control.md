@@ -36,6 +36,8 @@ Standard purchased-credit rates as checked on December 17, 2026, from the offici
 
 For the same uncached input and output quantities, the nominal rates are in the ratio 1:10:20:80 (Luna:Terra:Sol:Astra). Actual work may require different token counts, reasoning depths and retries; a cheaper model is not necessarily cheaper for every completed task. Cached input, speed multipliers and model-version differences matter. In particular older GPT-6 Astra has a different rate; do not generalize this table to every Astra or Terra version. Fast modes can consume more.
 
+**Same-day follow-up:** [Interpreting message estimates and Astra 6.3 vs Sol 6.2](2026-12-17-plus-message-estimates-astra-6-3-vs-sol-6-2.md) revises the Astra selection recommendation below in light of published included-usage estimates. The purchased-credit rate card is not a proxy for included allowance consumption.
+
 Recommended progression:
 
 1. Sol Instant for ordinary text discussion, requirements, questions and quick analysis.
