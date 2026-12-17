@@ -6,6 +6,8 @@ Include prerequisites, steps, verification and guardrails.
 
 ## Index
 
+- [How to use your ChatGPT Dot effectively](2026-12-17-use-chatgpt-dot-effectively.md) (2026-12-17)
+
 - [Plus usage optimization and model routing](2026-09-01-chatgpt-plus-usage-optimization-model-effort-and-tool-routing.md) (2026-09-01)
 - [Programming workflow and model routing](2026-09-02-1954-EEST-chatgpt-programming-workflow-model-routing.md) (2026-09-02)
 - [Concurrent web chat workflow](2026-09-02_chatgpt-web-ui-concurrent-chat-workflow.md) (2026-09-02)

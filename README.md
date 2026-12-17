@@ -19,6 +19,7 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-17 | [How to use your ChatGPT Dot effectively](workflows/2026-12-17-use-chatgpt-dot-effectively.md) | Workflow |
 | 2026-12-17 | [ChatGPT Plus: Interpreting Message Estimates and Astra 6.3 vs Sol 6.2](reports/2026-12-17-plus-message-estimates-astra-6-3-vs-sol-6-2.md) | Report |
 | 2026-12-17 | [ChatGPT Plus: Shared Usage, Model Selection and Subagent Control](reports/2026-12-17-chatgpt-plus-shared-usage-and-subagent-control.md) | Report |
 | 2026-12-15 | [Dots: Controls, Activity Monitoring and Governance](reports/2026-12-15-dots-controls-activity-monitoring-and-governance.md) | Report |
