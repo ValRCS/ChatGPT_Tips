@@ -6,6 +6,7 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [ChatGPT Plus: Instant-first and Approval-based Model Escalation](2026-12-17-instant-first-approval-based-escalation.md) (2026-12-17)
 - [GPT-6 Reasoning Levels and Controls: Instant, Max, Ultra and Persistent](2026-12-17-gpt-6-reasoning-levels-and-controls.md) (2026-12-17)
 - [ChatGPT Plus: Interpreting Message Estimates and Astra 6.3 vs Sol 6.2](2026-12-17-plus-message-estimates-astra-6-3-vs-sol-6-2.md) (2026-12-17)
 - [ChatGPT Plus: Shared Usage, Model Selection and Subagent Control](2026-12-17-chatgpt-plus-shared-usage-and-subagent-control.md) (2026-12-17)

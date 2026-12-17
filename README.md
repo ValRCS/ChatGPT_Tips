@@ -19,6 +19,8 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-17 | [ChatGPT Plus: Instant-first and Approval-based Model Escalation](reports/2026-12-17-instant-first-approval-based-escalation.md) | Report |
+| 2026-12-17 | [Resource-aware Model Escalation Policy v1.1](configuration/2026-12-17-resource-aware-model-escalation-policy.md) | Configuration |
 | 2026-12-17 | [GPT-6 Reasoning Levels and Controls: Instant, Max, Ultra and Persistent](reports/2026-12-17-gpt-6-reasoning-levels-and-controls.md) | Report |
 | 2026-12-17 | [How to use your ChatGPT Dot effectively](workflows/2026-12-17-use-chatgpt-dot-effectively.md) | Workflow |
 | 2026-12-17 | [ChatGPT Plus: Interpreting Message Estimates and Astra 6.3 vs Sol 6.2](reports/2026-12-17-plus-message-estimates-astra-6-3-vs-sol-6-2.md) | Report |
