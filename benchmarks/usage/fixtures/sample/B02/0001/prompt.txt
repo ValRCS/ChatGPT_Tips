@@ -1,0 +1,1 @@
+Classify all objects in the 3-row by 3-column grid. Return an object with objects (array of objects each with shape: circle|square|triangle, color: red|blue|green|yellow, row and column as 1-based integers) and total_objects (integer). Order row-major. Do not browse, execute code, or use external tools. Return only valid JSON (no Markdown).

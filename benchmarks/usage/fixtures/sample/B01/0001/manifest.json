@@ -1,0 +1,8 @@
+{
+  "task": "B01",
+  "seed": 1,
+  "files": {
+    "prompt.txt": "227c0323cd496eab07383c3e9532d81b878290fca357d21c7082da6f83502a9d",
+    "truth.json": "aa4823881417612e4986b94e011adf5d7dd528028fe04a3b33b68c3e22877d22"
+  }
+}

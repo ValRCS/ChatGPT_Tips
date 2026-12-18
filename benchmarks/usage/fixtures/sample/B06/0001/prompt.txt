@@ -1,0 +1,26 @@
+Review these independent Python functions (each assumes valid inputs of the stated type). Return issues (array with section: Fxx, category: boundary|state|logic, explanation). Identify one defect per defective function; do not flag correct functions. Do not browse, execute code, or use external tools. Return only valid JSON (no Markdown).
+
+F03: Return whether integer is even.
+def is_even(n):
+    return n % 2 == 1
+
+F04: Return None on empty list, otherwise first.
+def first(xs):
+    return xs[0]
+
+F06: Return list length.
+def length(xs):
+    return len(xs)
+
+F01: Return sum of all items.
+def total(xs):
+    return sum(xs[:-1])
+
+F05: Return greater number.
+def maximum(a,b):
+    return min(a,b)
+
+F02: Independent list on calls without xs.
+def append_item(x, xs=[]):
+    xs.append(x)
+    return xs

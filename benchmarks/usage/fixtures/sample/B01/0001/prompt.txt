@@ -1,0 +1,1 @@
+Explain process and thread in 150–200 words. Return a JSON object with explanation (string) and facts (object), assigning each of these properties to the typical applicable concept: separate_address_spaces, shared_address_space, own_stack. Assume conventional textbook definitions. Do not browse, execute code, or use external tools. Return only valid JSON (no Markdown).

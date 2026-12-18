@@ -1,0 +1,13 @@
+{
+  "kind": "facts",
+  "facts": {
+    "assignment": [
+      1,
+      5,
+      2,
+      3,
+      4
+    ],
+    "total_cost": 140
+  }
+}

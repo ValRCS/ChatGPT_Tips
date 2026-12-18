@@ -1,0 +1,176 @@
+{
+  "kind": "objects",
+  "objects": [
+    {
+      "row": 1,
+      "column": 1,
+      "shape": "circle",
+      "color": "red"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "shape": "square",
+      "color": "red"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "shape": "square",
+      "color": "yellow"
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "shape": "square",
+      "color": "yellow"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "shape": "circle",
+      "color": "red"
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "shape": "square",
+      "color": "red"
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "shape": "square",
+      "color": "yellow"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "shape": "triangle",
+      "color": "red"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "shape": "triangle",
+      "color": "yellow"
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "shape": "square",
+      "color": "blue"
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "shape": "triangle",
+      "color": "red"
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "shape": "square",
+      "color": "red"
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "shape": "circle",
+      "color": "red"
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "shape": "triangle",
+      "color": "red"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "shape": "square",
+      "color": "blue"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "shape": "square",
+      "color": "red"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "shape": "triangle",
+      "color": "blue"
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "shape": "square",
+      "color": "yellow"
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "shape": "triangle",
+      "color": "blue"
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "shape": "square",
+      "color": "blue"
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "shape": "triangle",
+      "color": "blue"
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "shape": "square",
+      "color": "green"
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "shape": "circle",
+      "color": "yellow"
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "shape": "triangle",
+      "color": "red"
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "shape": "circle",
+      "color": "green"
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "shape": "circle",
+      "color": "green"
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "shape": "triangle",
+      "color": "yellow"
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "shape": "triangle",
+      "color": "blue"
+    }
+  ],
+  "total_objects": 28,
+  "same_color_horizontal_pairs": 9,
+  "triangles_above_middle": 4
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "facts",
+  "facts": {
+    "separate_address_spaces": "process",
+    "shared_address_space": "thread",
+    "own_stack": "thread"
+  },
+  "word_range": [
+    150,
+    200
+  ],
+  "rubric": "Check conceptual accuracy of explanation, qualifications and example manually."
+}

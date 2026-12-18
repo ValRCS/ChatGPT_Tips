@@ -1,0 +1,18 @@
+{
+  "kind": "facts",
+  "facts": {
+    "records_per_workflow": 108,
+    "a_successes": 98,
+    "b_successes": 103,
+    "design": "observational",
+    "sampling": "convenience",
+    "sites": 1,
+    "random_assignment": false,
+    "independent_validation": false
+  },
+  "word_range": [
+    400,
+    500
+  ],
+  "rubric": "Check summary faithfulness and coverage manually."
+}

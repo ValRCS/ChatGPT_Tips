@@ -1,0 +1,26 @@
+{
+  "kind": "issues",
+  "issues": [
+    {
+      "section": "F03",
+      "category": "logic"
+    },
+    {
+      "section": "F04",
+      "category": "boundary"
+    },
+    {
+      "section": "F01",
+      "category": "boundary"
+    },
+    {
+      "section": "F05",
+      "category": "logic"
+    },
+    {
+      "section": "F02",
+      "category": "state"
+    }
+  ],
+  "rubric": "Check explanations manually."
+}

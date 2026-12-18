@@ -1,0 +1,9 @@
+{
+  "task": "B04",
+  "seed": 1,
+  "files": {
+    "document.txt": "e1ac6b7c30cb5c7c4ea20fb6f285fd88a06dadd0d6187e5fc1452b87ae94d1cc",
+    "prompt.txt": "43996d5b97469351a4a414d6833323a942833005e934dced17b0bf48dc8f8ff2",
+    "truth.json": "7ef6c025b83266d84f28b55106ab40a13b979b6d2ab1c4d2f30503c36019608f"
+  }
+}

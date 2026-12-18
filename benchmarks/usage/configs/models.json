@@ -1,0 +1,9 @@
+{
+  "sol-medium": {"chatgpt": "GPT-6.2 Sol Medium", "model": "openai/gpt-6.2-sol", "effort": "medium"},
+  "sol-high": {"chatgpt": "GPT-6.2 Sol High", "model": "openai/gpt-6.2-sol", "effort": "high"},
+  "sol-xhigh": {"chatgpt": "GPT-6.2 Sol Extra High", "model": "openai/gpt-6.2-sol", "effort": "xhigh"},
+  "sol-instant": {"chatgpt": "GPT-6.2 Sol Instant", "model": null, "effort": null},
+  "astra-medium": {"chatgpt": "GPT-6.3 Astra Medium", "model": "openai/gpt-6.3-astra", "effort": "medium"},
+  "astra-high": {"chatgpt": "GPT-6.3 Astra High", "model": "openai/gpt-6.3-astra", "effort": "high"},
+  "astra-xhigh": {"chatgpt": "GPT-6.3 Astra Extra High", "model": "openai/gpt-6.3-astra", "effort": "xhigh"}
+}

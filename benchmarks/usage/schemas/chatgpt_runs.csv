@@ -1,0 +1,1 @@
+run_id,batch_id,task,seed,config,cache_condition,prompt_sha256,image_sha256,started_at_utc,finished_at_utc,latency_seconds,status,answer_path,truth_path,notes

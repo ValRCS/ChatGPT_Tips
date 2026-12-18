@@ -1,0 +1,9 @@
+{
+  "task": "B02",
+  "seed": 1,
+  "files": {
+    "image.png": "52f007cb6f11600d3ee6fab4a79c5bebbc1fc1a06f2c3207ff5128c50a7f4157",
+    "prompt.txt": "721fa2f8a4fc7cb6062892e6cfb4bf5ade649a317d33c0b99eca7f5a6423b7b2",
+    "truth.json": "7aa9ac21e76001b7995cb09321ee8d3cb6a41d8d1048e68db07fa1098fed32a1"
+  }
+}

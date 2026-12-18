@@ -1,0 +1,1 @@
+{"pilot_tasks":["B01","B02","B05"],"pilot_models":["sol-instant","sol-medium","sol-high"],"seeds":[1,2,3],"order_seed":20261218,"max_tokens":8192,"cache_condition":"cold","provider":"openai"}

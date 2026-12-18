@@ -1,0 +1,54 @@
+{
+  "kind": "issues",
+  "issues": [
+    {
+      "section": "S07",
+      "category": "contradiction"
+    },
+    {
+      "section": "S12",
+      "category": "methodology"
+    },
+    {
+      "section": "S17",
+      "category": "generalization"
+    },
+    {
+      "section": "S20",
+      "category": "numerical"
+    },
+    {
+      "section": "S24",
+      "category": "contradiction"
+    },
+    {
+      "section": "S32",
+      "category": "causal"
+    },
+    {
+      "section": "S35",
+      "category": "contradiction"
+    },
+    {
+      "section": "S41",
+      "category": "causal"
+    },
+    {
+      "section": "S46",
+      "category": "generalization"
+    },
+    {
+      "section": "S47",
+      "category": "methodology"
+    },
+    {
+      "section": "S49",
+      "category": "numerical"
+    },
+    {
+      "section": "S54",
+      "category": "numerical"
+    }
+  ],
+  "rubric": "Manually check evidence, rationale, severity and valid unanticipated findings."
+}
