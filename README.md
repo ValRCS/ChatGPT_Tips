@@ -19,6 +19,7 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-18 | [ChatGPT Dot and Persistent AI Agents: Architecture, Alternatives and Operational Control](reports/2026-12-18-dots-persistent-agents-architecture-and-alternatives.md) | Report |
 | 2026-12-17 | [ChatGPT Plus: Image Generation and Editing Allowance](reports/2026-12-17-chatgpt-plus-image-generation-and-editing-allowance.md) | Report |
 | 2026-12-17 | [ChatGPT Plus: Instant-first and Approval-based Model Escalation](reports/2026-12-17-instant-first-approval-based-escalation.md) | Report |
 | 2026-12-17 | [Resource-aware Model Escalation Policy v1.1](configuration/2026-12-17-resource-aware-model-escalation-policy.md) | Configuration |
