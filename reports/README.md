@@ -6,6 +6,8 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [Repository Discovery and Execution Transparency in ChatGPT](2026-12-20-repository-discovery-and-execution-transparency.md) (2026-12-20)
+
 - [GitHub Commits: Model Reasoning and Tool Access](2026-12-20-github-commits-model-reasoning-and-tool-access.md) (2026-12-20)
 
 - [ChatGPT Dot and Persistent AI Agents: Architecture, Alternatives and Operational Control](2026-12-18-dots-persistent-agents-architecture-and-alternatives.md) (2026-12-18)
