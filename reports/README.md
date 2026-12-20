@@ -6,6 +6,8 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [GitHub Commits: Model Reasoning and Tool Access](2026-12-20-github-commits-model-reasoning-and-tool-access.md) (2026-12-20)
+
 - [ChatGPT Dot and Persistent AI Agents: Architecture, Alternatives and Operational Control](2026-12-18-dots-persistent-agents-architecture-and-alternatives.md) (2026-12-18)
 - [ChatGPT Plus: Image Generation and Editing Allowance](2026-12-17-chatgpt-plus-image-generation-and-editing-allowance.md) (2026-12-17)
 - [ChatGPT Plus: Instant-first and Approval-based Model Escalation](2026-12-17-instant-first-approval-based-escalation.md) (2026-12-17)
