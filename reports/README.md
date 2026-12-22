@@ -6,6 +6,8 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [ChatGPT Plus Usage Analytics: Untitled Conversations](2026-12-22-usage-analytics-untitled-conversations.md) (2026-12-22)
+
 - [Repository Discovery and Execution Transparency in ChatGPT](2026-12-20-repository-discovery-and-execution-transparency.md) (2026-12-20)
 
 - [GitHub Commits: Model Reasoning and Tool Access](2026-12-20-github-commits-model-reasoning-and-tool-access.md) (2026-12-20)
