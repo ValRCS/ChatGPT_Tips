@@ -19,6 +19,7 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-23 | [Automatic Model Routing for ChatGPT and Codex](reports/2026-12-23-automatic-model-routing-chatgpt-and-codex.md) | Report |
 | 2026-12-23 | [ChatGPT Plus: Model and Reasoning Task Matrices](reports/2026-12-23-plus-model-and-reasoning-task-matrices.md) | Report |
 | 2026-12-23 | [ChatGPT Instant: Reliability and Source Grounding](reports/2026-12-23-instant-reliability-and-source-grounding.md) · [Evidence-first instructions](configuration/2026-12-23-evidence-first-instructions.md) | Report / Configuration |
 | 2026-12-22 | [ChatGPT Plus Usage Analytics: Untitled Conversations](reports/2026-12-22-usage-analytics-untitled-conversations.md) | Report |
