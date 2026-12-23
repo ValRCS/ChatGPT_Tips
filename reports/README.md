@@ -6,6 +6,8 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [Automatic Model Routing for ChatGPT and Codex](2026-12-23-automatic-model-routing-chatgpt-and-codex.md) (2026-12-23)
+
 - [ChatGPT Plus: Model and Reasoning Task Matrices](2026-12-23-plus-model-and-reasoning-task-matrices.md) (2026-12-23)
 
 - [ChatGPT Instant: Reliability and Source Grounding](2026-12-23-instant-reliability-and-source-grounding.md) (2026-12-23)
