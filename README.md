@@ -19,6 +19,7 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-23 | [ChatGPT Instant: Reliability and Source Grounding](reports/2026-12-23-instant-reliability-and-source-grounding.md) · [Evidence-first instructions](configuration/2026-12-23-evidence-first-instructions.md) | Report / Configuration |
 | 2026-12-22 | [ChatGPT Plus Usage Analytics: Untitled Conversations](reports/2026-12-22-usage-analytics-untitled-conversations.md) | Report |
 | 2026-12-20 | [Repository Discovery and Execution Transparency in ChatGPT](reports/2026-12-20-repository-discovery-and-execution-transparency.md) | Report |
 | 2026-12-20 | [GitHub Commits: Model Reasoning and Tool Access](reports/2026-12-20-github-commits-model-reasoning-and-tool-access.md) | Report |

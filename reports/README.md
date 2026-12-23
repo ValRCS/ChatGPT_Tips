@@ -6,6 +6,8 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [ChatGPT Instant: Reliability and Source Grounding](2026-12-23-instant-reliability-and-source-grounding.md) (2026-12-23)
+
 - [ChatGPT Plus Usage Analytics: Untitled Conversations](2026-12-22-usage-analytics-untitled-conversations.md) (2026-12-22)
 
 - [Repository Discovery and Execution Transparency in ChatGPT](2026-12-20-repository-discovery-and-execution-transparency.md) (2026-12-20)
