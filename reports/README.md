@@ -6,6 +6,8 @@ Include research date, scope, source URLs and caveats.
 
 ## Index
 
+- [ChatGPT Plus: Model and Reasoning Task Matrices](2026-12-23-plus-model-and-reasoning-task-matrices.md) (2026-12-23)
+
 - [ChatGPT Instant: Reliability and Source Grounding](2026-12-23-instant-reliability-and-source-grounding.md) (2026-12-23)
 
 - [ChatGPT Plus Usage Analytics: Untitled Conversations](2026-12-22-usage-analytics-untitled-conversations.md) (2026-12-22)
