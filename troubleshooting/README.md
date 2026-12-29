@@ -6,6 +6,8 @@ Include symptom, reproduction, diagnosis, remedy and verification.
 
 ## Index
 
-No entries yet. Add dated documents here as relevant.
+| Date | Document |
+| --- | --- |
+| 2026-12-29 | [Restore the Codex desktop Projects sidebar](2026-12-29-codex-desktop-projects-sidebar-toggle.md) |
 
 [Return to repository index](../README.md)
