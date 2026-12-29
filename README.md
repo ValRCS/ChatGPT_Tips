@@ -19,6 +19,7 @@ This repository is a public, version-controlled knowledge base for experienced A
 
 | Date | Document | Category |
 | --- | --- | --- |
+| 2026-12-29 | [ChatGPT Plus: Last-used model as an implicit default](experiments/2026-12-29-last-used-model-default-persistence.md) | Experiment |
 | 2026-12-23 | [Automatic Model Routing for ChatGPT and Codex](reports/2026-12-23-automatic-model-routing-chatgpt-and-codex.md) | Report |
 | 2026-12-23 | [ChatGPT Plus: Model and Reasoning Task Matrices](reports/2026-12-23-plus-model-and-reasoning-task-matrices.md) | Report |
 | 2026-12-23 | [ChatGPT Instant: Reliability and Source Grounding](reports/2026-12-23-instant-reliability-and-source-grounding.md) · [Evidence-first instructions](configuration/2026-12-23-evidence-first-instructions.md) | Report / Configuration |
