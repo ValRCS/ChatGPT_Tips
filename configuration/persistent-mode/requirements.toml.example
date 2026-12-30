@@ -1,0 +1,10 @@
+# Administrator-owned example, NOT a user-level equivalent.
+# Verify support, installation location and precedence in installed client.
+# OpenAI's Nov 12 security article documents these managed keys.
+allowed_sandbox_modes = ["read-only", "workspace-write"]
+allowed_web_search_modes = ["cached"]
+experimental_network.enabled = true
+experimental_network.managed_allowed_domains_only = true
+# Empty allowlist is a starting point, not permission to access arbitrary hosts.
+experimental_network.allowed_domains = []
+# Configure explicitly required endpoints with administrator; verify default-deny.

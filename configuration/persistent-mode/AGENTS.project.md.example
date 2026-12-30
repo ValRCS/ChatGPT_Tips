@@ -1,0 +1,17 @@
+# Project execution instructions
+
+## Scope
+- Workspace: [approved checkout]; origin: [approved URL]; branch: [feature branch].
+- Required tools: [runtime, test tools]. SSH: none unless explicitly approved.
+- No external connectors, deployment or unrelated access.
+
+## Objective and verification
+- Deliver: [specific outcome].
+- Baseline: [commands, expected failures]; acceptance: [test commands and thresholds].
+- Maintain a concise task log; record failed attempts and unresolved issues.
+- Stop when acceptance passes, [minutes] elapsed, [usage threshold], [retry count] exhausted, or a permission is missing.
+- Preserve existing user changes; report any unexplained dirty state before editing.
+- Commit to approved branch if permitted, no merge or force-push. Summarize evidence and risks.
+
+## Preflight
+Use the companion preflight scripts and complete manual acceptance criteria in the exact execution context. For delegated work, verify each agent's access. Report a blocker instead of weakening controls.

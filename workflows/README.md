@@ -6,6 +6,8 @@ Include prerequisites, steps, verification and guardrails.
 
 ## Index
 
+- [Persistent mode security and preflight framework](persistent-preflight/README.md) (2026-12-30)
+
 - [How to use your ChatGPT Dot effectively](2026-12-17-use-chatgpt-dot-effectively.md) (2026-12-17)
 
 - [Plus usage optimization and model routing](2026-09-01-chatgpt-plus-usage-optimization-model-effort-and-tool-routing.md) (2026-09-01)

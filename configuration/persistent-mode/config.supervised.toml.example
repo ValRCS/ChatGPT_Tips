@@ -1,0 +1,10 @@
+# Merge intentionally into trusted local Codex config; confirm version support.
+# Offline workspace-only baseline. Not a complete read restriction.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+approvals_reviewer = "user"
+allow_login_shell = false
+web_search = "cached"
+
+[sandbox_workspace_write]
+network_access = false
